@@ -218,6 +218,12 @@ h3{border-left:4px solid var(--navy);padding-left:11px;line-height:1.4}
  .tfcards .st{grid-row:1/3}
  .tfcards b{font-size:18px;margin:0}.tfcards .tx{font-size:15.5px}
 }
+
+/* 목차: 연회색 카드 + 남색 번호, 본문 카드와 같은 결 */
+.toc a{background:#edf2f6!important;color:var(--navy)!important;border:0!important;border-left:6px solid #9fb0c8!important;border-radius:4px 12px 12px 4px!important;font-weight:800;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.toc a b{background:var(--navy)!important;color:#fff!important}
+.toc a:hover,.toc a:focus-visible{background:#fff!important}
+.toc a{display:flex!important;align-items:center;gap:10px}.toc a b{margin:0!important;flex:none}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
