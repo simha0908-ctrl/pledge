@@ -22,6 +22,7 @@ tr,.after,.timeline,.bio{break-inside:avoid}
 .ptip{margin:0;font:13px/1.5 system-ui,sans-serif;color:#3b4252;text-align:center;padding:8px;background:#eef0f4}
 @page{size:A4;margin:12mm 0}@page :first{margin-top:0}
 @media print{.toc{display:grid!important}html{background:#fff}body{width:auto;margin:0;box-shadow:none}.ptip{display:none}}
+.cover .in{display:grid;grid-template-columns:minmax(0,1fr) 38mm;column-gap:8mm}.cover .kicker{grid-column:1/-1}.cover h1{grid-column:1;margin:5mm 0 3mm!important}.cv{display:contents!important}.cv>div:first-child{grid-column:1}.cphoto{grid-column:2;grid-row:2/4;align-self:stretch;width:100%!important;aspect-ratio:auto!important;margin:6.2mm 0 1mm}.cover .role{margin-bottom:0}
 '''
 s=s.replace('</style>',css+'</style>',1)
 s=s.replace('<body>','<body>\n<p class="ptip">출력용 A4 (인쇄할 때 용지 A4, 배경 그래픽 켜기)</p>',1)
