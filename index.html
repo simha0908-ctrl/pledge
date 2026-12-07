@@ -246,6 +246,8 @@ h3{border-left:4px solid var(--navy);padding-left:11px;line-height:1.4}
  .sec+h2{border-top:0;margin-top:0;padding-top:0}
  .sec+.repbox{margin-top:0}
 }
+/* 폰 표지: 사진 칸을 왼쪽 글 묶음 높이에 맞춤 */
+@media(max-width:600px){.cv{grid-template-columns:minmax(0,1fr) 34vw;align-items:stretch}.cphoto{aspect-ratio:auto;height:auto;margin:8px 0 6px}.cover .role{margin-bottom:0}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
