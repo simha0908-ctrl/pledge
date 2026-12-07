@@ -71,6 +71,65 @@ ol.steps{padding-left:22px}ol.steps li{margin:4px 0}ol.steps li::marker{color:va
 .close .big{font-size:20px;font-weight:900;color:var(--navy)}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start;white-space:normal;width:auto}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--sub);font-weight:400}.stack td:empty{display:none}tr.new td:first-child{box-shadow:none}.bio{grid-template-columns:1fr}.photo{max-width:140px}.timeline{grid-template-columns:repeat(2,minmax(0,1fr))}.after{flex-direction:column;gap:6px}}
 @media print{.notice,.chk{border-color:#b3261e}.toc{display:none}}
+
+/* A안 표지: 남색 띠 + 흰 글씨 */
+.cover{background:var(--navy);color:#fff;border-bottom:0}
+.kicker{color:#c9d1e0;font-weight:500;padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,.25)}
+.cover h1{color:#fff;font-size:clamp(20px,3vw,26px);font-weight:700;margin:14px 0 12px}
+.cover .slogan{color:#fff;font-size:clamp(30px,5vw,46px);line-height:1.15;letter-spacing:-.02em;margin:0 0 6px}
+.cover .slogan em{font-style:normal;color:var(--gold)}
+.cover .meta{color:#dfe4ee;margin-bottom:18px}
+.num,.name{color:#fff}.num .n{font-size:clamp(28px,5vw,44px);font-weight:700}
+.role{color:#c9d1e0}
+.toc a{color:#fff;border:1.5px solid rgba(255,255,255,.55);background:rgba(255,255,255,.06)}
+.toc a b{background:var(--gold);color:var(--navy)}
+.toc a:hover,.toc a:focus-visible{background:rgba(255,255,255,.16)}
+.after b{background:#f8f4ea;border:1px solid #e6dcc3}
+
+/* 휴대폰: 표를 약속 단위 카드로 (제목, 설명, 시점) */
+.who{margin:4px 0 22px}.num .gi,.num .bn{font-size:18px}.cover .meta{margin-bottom:22px}
+@media(max-width:600px){
+ body{font-size:16px;line-height:1.7}
+ .cover h1{margin:12px 0 18px}
+ .cover .slogan{font-size:34px}
+ .name{font-size:36px}
+ .num .n{font-size:30px}
+ .toc a{font-size:16px;padding:12px 14px}
+ h2{font-size:23px;margin-top:44px}
+ .lead{font-size:16px}
+ table{font-size:15px}
+ .stack tr{display:block;padding:16px 0;border-bottom:1px solid var(--line)}
+ .stack td{display:block;padding:0;padding-inline-start:0;border:0;width:auto;white-space:normal}
+ .stack td::before{content:none}
+ .stack td:first-child{font-size:17px;font-weight:700;color:var(--navy);line-height:1.45;margin-bottom:6px}
+ .stack td:nth-child(2){font-size:15.5px;line-height:1.7}
+ .stack td:nth-child(3){display:inline-block;margin-top:10px;font-size:13px;font-weight:700;color:var(--navy);background:#f8f4ea;border:1px solid #e6dcc3;border-radius:999px;padding:2px 12px}
+ .stack tr:first-child{padding-top:4px}
+ .after{padding:14px 16px}.after span{font-size:16px}
+ .timeline div{font-size:14px}
+}
+
+/* A시안 맞춤 */
+.cv{display:grid;grid-template-columns:minmax(0,1fr) clamp(96px,22vw,180px);gap:18px;align-items:center}
+.cphoto{aspect-ratio:3/4;background:#e4e7ec;border-radius:3px;display:grid;place-items:center;color:#5b6577;font-size:14px}
+.who{gap:6px 14px;margin:14px 0 4px;align-items:baseline}
+.num{gap:4px}.num .gi{font-size:17px;font-weight:700}.num .n{font-size:20px!important;font-weight:700}.num .bn{display:none}
+.name{font-size:clamp(34px,6vw,48px)!important;letter-spacing:.06em}
+.cover .role{font-size:14px;margin:0 0 20px}
+.cover .meta{margin-bottom:0}
+h2{border-bottom:0;padding:22px 0 0;border-top:1px solid var(--line);margin-top:36px}
+.rep{margin:36px 0 -6px;padding:14px 16px 0;background:#f8f4ea;border:1px solid #e6dcc3;border-bottom:0;border-radius:6px 6px 0 0;font-size:13px;font-weight:700;color:var(--navy)}
+.rep+h2{margin-top:0;border-top:0;background:#f8f4ea;border:1px solid #e6dcc3;border-top:0;border-bottom:0;padding:6px 16px 4px}
+.rep+h2+.lead{background:#f8f4ea;border:1px solid #e6dcc3;border-top:0;border-radius:0 0 6px 6px;padding:0 16px 14px;max-width:none}
+h2 .no{width:1.35em;height:1.35em}
+.after{border:1px solid #e6dcc3;background:#f8f4ea;border-radius:6px}
+.after b{background:none;border:0;padding:0;color:var(--navy)}
+@media(max-width:600px){.cover .slogan{font-size:31px}.cphoto{font-size:12px}.cv{gap:14px}}
+.doc>h2:first-child{border-top:0;padding-top:0}
+.rep+h2{margin-bottom:0;padding-bottom:10px;scroll-margin-top:52px}
+@media(max-width:600px){h2{font-size:21px}}
+.rep{max-width:none}
+tr.new td:first-child{box-shadow:none;font-weight:500}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -78,12 +137,15 @@ ol.steps{padding-left:22px}ol.steps li{margin:4px 0}ol.steps li::marker{color:va
 <header class="cover"><div class="in">
 <p class="kicker">전국전력노동조합 광주전남지부 지부위원장 선거</p>
 <h1>광주전남지부 세부 공약집</h1>
+<div class="cv"><div>
+<p class="slogan">듣고, 바꾸고, <em>지킵니다</em></p>
+<p class="meta">광주전남 조합원이 주인인 지부</p>
 <div class="who">
 <p class="num"><span class="gi">기호</span><span class="n">[ ]</span><span class="bn">번</span></p>
-<div><p class="name">이정관</p><p class="role">광주전남지부 지부위원장 후보</p></div>
+<div><p class="name">이정관</p></div>
 </div>
-<p class="slogan"><span class="hl">듣고, 바꾸고, 지킵니다</span></p>
-<p class="meta">광주전남 조합원이 주인인 지부</p>
+<p class="role">광주전남지부 지부위원장 후보</p>
+</div><div class="cphoto">후보 사진</div></div>
 <ul class="toc">
 <li><a href="#p1"><b>1</b> 공정하고 예측 가능한 본부 인사</a></li>
 <li><a href="#p2"><b>2</b> 조합원의 목소리를 듣습니다</a></li>
@@ -114,6 +176,7 @@ ol.steps{padding-left:22px}ol.steps li{margin:4px 0}ol.steps li::marker{color:va
 </dl>
 </div>
 
+<p class="rep">대표 공약</p>
 <h2 id="p1"><span class="no">1</span>공정하고 예측 가능한 본부 인사</h2>
 <p class="lead">조합원이 인사 기준을 미리 알고, 결과에 이의를 말할 수 있는 본부 인사를 만들겠습니다.</p>
 <table class="stack">

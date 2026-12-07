@@ -82,6 +82,40 @@ h1.pg{font-size:22px;margin:0 auto 4px;max-width:1640px;color:light-dark(#141a26
 .qrp span{display:block;font-size:1.45cqw;color:var(--sub);line-height:1.2;margin-top:.3cqw;white-space:nowrap}
 .sum .foot{grid-template-columns:minmax(0,1fr);padding-block:1.6cqw}
 .qrall{border:0;display:block;padding:0;aspect-ratio:auto}.qrall .q{width:100%;height:auto;aspect-ratio:1}.qrall span{display:block;font-size:1.45cqw;color:var(--sub);font-weight:500;margin-top:.3cqw;text-align:center}
+
+/* A안: 남색 상단 띠 + 흰 글씨, 노랑은 "지킵니다"와 대표 공약 태그만 */
+.top{background:var(--navy);color:#fff;border-bottom:0;padding:3.2cqw 6cqw 3.4cqw;grid-template-columns:minmax(0,1fr) 19cqw;column-gap:5cqw}
+.kick{color:#c9d1e0;font-weight:500;padding-bottom:1.6cqw;border-bottom:.15cqw solid rgba(255,255,255,.25);margin-bottom:1.4cqw}
+.slogan{display:block;background:none;color:#fff;font-size:5.4cqw;line-height:1.15;margin:0;letter-spacing:-.02em}
+.slogan em{font-style:normal;color:var(--gold)}
+.sub2{color:#dfe4ee;font-size:2.4cqw;margin-top:1cqw}
+.hd{gap:2.4cqw;margin-top:2.6cqw;align-items:baseline}
+.num{color:#fff}.num .gi{font-size:3cqw}.num .n{font-size:3.4cqw;font-weight:700}.num .n::after{content:none}
+.name{color:#fff;font-size:7.2cqw;letter-spacing:.06em}
+.role{color:#c9d1e0;font-size:2.1cqw;margin-top:.6cqw}
+.photo{background:#e4e7ec;border:0;border-radius:.4cqw;color:#5b6577;font-size:2.2cqw;align-self:center}
+.hero{border:.2cqw solid #e6dcc3;background:#f8f4ea;border-radius:1cqw}
+.hero .tag{background:none;color:var(--navy);padding:0;font-size:1.8cqw;margin-bottom:.4cqw}
+.hero h3::before{content:"1";display:inline-grid;place-items:center;width:4.2cqw;height:4.2cqw;border-radius:50%;background:var(--navy);color:#fff;font-size:2.6cqw;margin-right:1.4cqw;vertical-align:.3cqw}
+.items li::before{background:var(--ink);width:.6cqw;height:.6cqw}
+.sum .pl:not(.hero) h3{font-size:3.4cqw}
+.no{width:4.4cqw;height:4.4cqw;font-size:2.4cqw}
+.pl{grid-template-columns:4.4cqw minmax(0,1fr)}
+.q.ok{border:0}.q{border:.2cqw solid #9aa4b8}
+.bottom{border-top:.4cqw solid var(--navy);flex-direction:column;text-align:center;gap:.8cqw}
+.bottom .vote{text-align:center;font-size:3cqw}.bottom .vote br{display:none}.bottom .vote em{background:none}
+
+.foot{padding:1.2cqw 6cqw}
+.sum .foot .bio{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:.15cqw solid #c5ccd8;font-size:1.7cqw}
+.sum .foot .bio dt{padding:.8cqw 1.2cqw 2.6cqw;color:var(--sub);border-right:.15cqw solid #c5ccd8;grid-row:1}
+.sum .foot .bio dt:nth-of-type(4){border-right:0}
+.sum .foot .bio dd{display:none}
+
+.top{padding:2.8cqw 6cqw 3cqw}.hd{margin-top:2cqw}
+.sum .items{font-size:2.1cqw;line-height:1.42}.sum .hero .items{font-size:2.15cqw}.items .b{font-weight:400}
+.sum .pl:not(.hero) h3{font-size:3.1cqw}.hero h3{font-size:3.6cqw}
+.body{padding:1.6cqw 6cqw;gap:0}
+.bottom{padding:1.2cqw 6cqw 1.6cqw;gap:.4cqw}.bottom .msg{font-size:2cqw}.bottom .vote{font-size:2.7cqw}
 </style>
 </head>
 <body>
@@ -89,19 +123,20 @@ h1.pg{font-size:22px;margin:0 auto 4px;max-width:1640px;color:light-dark(#141a26
 <header class="top">
 <p class="kick">전국전력노동조합 광주전남지부 · 지부위원장 선거</p>
 <div>
+<p class="slogan">듣고, 바꾸고, <em>지킵니다</em></p>
+<p class="sub2">광주전남 조합원이 주인인 지부</p>
 <div class="hd">
 <p class="num"><span class="gi">기호</span><span class="n">[ ]</span></p>
-<div><p class="name">이정관</p><p class="role">광주전남지부 지부위원장 후보</p></div>
+<p class="name">이정관</p>
 </div>
-<p style="margin-top:1cqw"><span class="slogan">듣고, 바꾸고, 지킵니다</span></p>
-<p class="sub2">광주전남 조합원이 주인인 지부</p>
+<p class="role">광주전남지부 지부위원장 후보</p>
 </div>
 <div class="photo">후보 사진</div>
 </header>
 
 <section class="body">
 <div class="pl hero"><div class="qrp"><div class="q" data-u="https://simha0908-ctrl.github.io/pledge/#p1"></div><span>공약 1 자세히</span></div><div>
-<span class="tag">대표 공약 1</span>
+<span class="tag">대표 공약</span>
 <h3>공정하고 예측 가능한 본부 인사</h3>
 <ul class="items one">
 <li>본부·사업소 마일리지 점수 기준, 2027년 인사 TF에서 확정</li>
@@ -149,7 +184,7 @@ h1.pg{font-size:22px;margin:0 auto 4px;max-width:1640px;color:light-dark(#141a26
 </footer>
 <div class="bottom">
 <p class="msg">인사는 공정하게, 소통은 가까이, 약속은 끝까지.<br>광주전남 조합원의 목소리로 지부를 움직이겠습니다.</p>
-<p class="vote">투표일 <em>[날짜]</em><br>기호 [ ]번 이정관</p>
+<p class="vote">투표일 <em>[날짜]</em> / 기호 [ ]번 이정관</p>
 </div>
 </article>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
