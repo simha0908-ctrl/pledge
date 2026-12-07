@@ -10,9 +10,9 @@
 /* VOICE: 두 전단을 나란히 놓고 고르는 비교판. 흰 바탕, 흑백 복사에도 버티게.
    IDEA: 시안 A(흰 바탕 기본형)에 원래 전단 문구를 그대로 얹는다.
    PICTURE: 큰 기호와 이름, 남색 테두리의 대표 공약 상자.
-   COLOUR/TYPE: 흰 바탕, 남색 #14213d 글씨와 괘선, 노랑 #f5b700 형광펜 강조만. Noto Sans KR.
+   COLOUR/TYPE: 흰 바탕, 남색 #213c57 글씨와 괘선, 노랑 #e2c770 형광펜 강조만. Noto Sans KR.
    LAYOUT: A4 세로 210x297mm, 100cqw = 210mm. 공약 항목은 원본처럼 2열. */
-:root{color-scheme:light dark;--bg:light-dark(#d8dbe2,#0c0f15);--navy:#14213d;--gold:#f5b700;--ink:#141a26;--sub:#4c566a;--rule:#d5dae3}
+:root{color-scheme:light dark;--bg:light-dark(#d8dbe2,#0c0f15);--navy:#213c57;--gold:#e2c770;--ink:#141a26;--sub:#4c566a;--rule:#d5dae3}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);font:16px/1.5 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;padding:20px max(2vw,10px)}
@@ -94,7 +94,7 @@ h1.pg{font-size:22px;margin:0 auto 4px;max-width:1640px;color:light-dark(#141a26
 .name{color:#fff;font-size:7.2cqw;letter-spacing:.06em}
 .role{color:#c9d1e0;font-size:2.1cqw;margin-top:.6cqw}
 .photo{background:#e4e7ec;border:0;border-radius:.4cqw;color:#5b6577;font-size:2.2cqw;align-self:center}
-.hero{border:.2cqw solid #e6dcc3;background:#f8f4ea;border-radius:1cqw}
+.hero{border:.2cqw solid #e3e0d7;background:#f8f4e8;border-radius:1cqw}
 .hero .tag{background:none;color:var(--navy);padding:0;font-size:1.8cqw;margin-bottom:.4cqw}
 .hero h3::before{content:"1";display:inline-grid;place-items:center;width:4.2cqw;height:4.2cqw;border-radius:50%;background:var(--navy);color:#fff;font-size:2.6cqw;margin-right:1.4cqw;vertical-align:.3cqw}
 .items li::before{background:var(--ink);width:.6cqw;height:.6cqw}
@@ -116,6 +116,16 @@ h1.pg{font-size:22px;margin:0 auto 4px;max-width:1640px;color:light-dark(#141a26
 .sum .pl:not(.hero) h3{font-size:3.1cqw}.hero h3{font-size:3.6cqw}
 .body{padding:1.6cqw 6cqw;gap:0}
 .bottom{padding:1.2cqw 6cqw 1.6cqw;gap:.4cqw}.bottom .msg{font-size:2cqw}.bottom .vote{font-size:2.7cqw}
+
+/* 시안 정렬: 번호 원은 제목 앞, 항목은 원 왼쪽 끝 기준 */
+.pl,.sum .pl:not(.hero){display:block}
+.hero h3::before{content:none}
+.pl h3{display:flex;align-items:center;gap:1.4cqw}
+.no{width:4.2cqw;height:4.2cqw;font-size:2.4cqw;flex:none}
+.items li{padding-left:1.8cqw}.items li::before{left:.3cqw}
+.hd{align-items:center}
+:root{--ink:#1f1f1f;--rule:#e6e6e6}
+.pl+.pl{border-top:.15cqw solid #e6e6e6}
 </style>
 </head>
 <body>
@@ -137,7 +147,7 @@ h1.pg{font-size:22px;margin:0 auto 4px;max-width:1640px;color:light-dark(#141a26
 <section class="body">
 <div class="pl hero"><div class="qrp"><div class="q" data-u="https://simha0908-ctrl.github.io/pledge/#p1"></div><span>공약 1 자세히</span></div><div>
 <span class="tag">대표 공약</span>
-<h3>공정하고 예측 가능한 본부 인사</h3>
+<h3><span class="no">1</span>공정하고 예측 가능한 본부 인사</h3>
 <ul class="items one">
 <li>본부·사업소 마일리지 점수 기준, 2027년 인사 TF에서 확정</li>
 <li class="b">2027년 인사 TF 발족 → 산업안전기간 사업소 의견 수렴 → 공청회 → 11월 확정</li>
@@ -145,8 +155,8 @@ h1.pg{font-size:22px;margin:0 auto 4px;max-width:1640px;color:light-dark(#141a26
 </ul>
 </div></div>
 
-<div class="pl"><div class="qrp"><div class="q" data-u="https://simha0908-ctrl.github.io/pledge/#p2"></div><span>공약 2 자세히</span></div><span class="no">2</span><div>
-<h3>조합원의 목소리를 듣습니다</h3>
+<div class="pl"><div class="qrp"><div class="q" data-u="https://simha0908-ctrl.github.io/pledge/#p2"></div><span>공약 2 자세히</span></div><div>
+<h3><span class="no">2</span>조합원의 목소리를 듣습니다</h3>
 <ul class="items one">
 <li>지부 홈페이지와 SNS, 익명 소통 창구 상시 운영</li>
 <li>지회 요청 시 언제든 지회 조합원과 면담</li>
@@ -155,8 +165,8 @@ h1.pg{font-size:22px;margin:0 auto 4px;max-width:1640px;color:light-dark(#141a26
 </ul>
 </div></div>
 
-<div class="pl"><div class="qrp"><div class="q" data-u="https://simha0908-ctrl.github.io/pledge/#p3"></div><span>공약 3 자세히</span></div><span class="no">3</span><div>
-<h3>조합원을 위해 행동합니다</h3>
+<div class="pl"><div class="qrp"><div class="q" data-u="https://simha0908-ctrl.github.io/pledge/#p3"></div><span>공약 3 자세히</span></div><div>
+<h3><span class="no">3</span>조합원을 위해 행동합니다</h3>
 <ul class="items tight">
 <li class="w">반기마다 공약 이행 현황 보고</li>
 <li class="w">순천·나주 배전센터 통합 운영</li>
@@ -165,8 +175,8 @@ h1.pg{font-size:22px;margin:0 auto 4px;max-width:1640px;color:light-dark(#141a26
 </ul>
 </div></div>
 
-<div class="pl"><div class="qrp"><div class="q" data-u="https://simha0908-ctrl.github.io/pledge/#p4"></div><span>공약 4 자세히</span></div><span class="no">4</span><div>
-<h3>임신·육아하는 조합원을 지킵니다</h3>
+<div class="pl"><div class="qrp"><div class="q" data-u="https://simha0908-ctrl.github.io/pledge/#p4"></div><span>공약 4 자세히</span></div><div>
+<h3><span class="no">4</span>임신·육아하는 조합원을 지킵니다</h3>
 <ul class="items">
 <li class="w b">임산부 내무 업무 전담: 나주지회 시행 중 → 본부 내 확대</li>
 <li class="w">셋째 자녀부터 시범 시행: 초등학교 3학년까지 인사발령 보류</li>

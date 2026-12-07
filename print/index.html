@@ -10,9 +10,9 @@
 /* VOICE: 조합원에게 드리는 약속 문서. 전단 시안 A와 같은 옷.
    IDEA: 흰 종이에 남색 글씨, 굵은 남색 괘선, 노랑은 형광펜 강조만.
    PICTURE: 첫 화면의 큰 기호와 이름, 형광펜 슬로건, 4개 공약 목차.
-   COLOUR/TYPE: 흰 바탕 고정, 남색 #14213d, 노랑 #f5b700. Noto Sans KR 900/700/500.
+   COLOUR/TYPE: 흰 바탕 고정, 남색 #213c57, 노랑 #e2c770. Noto Sans KR 900/700/500.
    LAYOUT: 한 단 문서, 공약마다 표와 바뀌면 상자, 확인 필요는 빨간 점선. */
-:root{color-scheme:light;--bg:#ffffff;--ink:#141a26;--sub:#4c566a;--line:#d5dae3;--navy:#14213d;--gold:#f5b700;--head:#f1f3f7;--chk:#b3261e;--chkbg:#fff4f2}
+:root{color-scheme:light;--bg:#ffffff;--ink:#141a26;--sub:#4c566a;--line:#d5dae3;--navy:#213c57;--gold:#e2c770;--head:#f1f3f7;--chk:#b3261e;--chkbg:#fff4f2}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
 .hl{background:linear-gradient(transparent 62%,var(--gold) 62%)}
@@ -84,7 +84,7 @@ ol.steps{padding-left:22px}ol.steps li{margin:4px 0}ol.steps li::marker{color:va
 .toc a{color:#fff;border:1.5px solid rgba(255,255,255,.55);background:rgba(255,255,255,.06)}
 .toc a b{background:var(--gold);color:var(--navy)}
 .toc a:hover,.toc a:focus-visible{background:rgba(255,255,255,.16)}
-.after b{background:#f8f4ea;border:1px solid #e6dcc3}
+.after b{background:#f8f4e8;border:1px solid #e3e0d7}
 
 /* 휴대폰: 표를 약속 단위 카드로 (제목, 설명, 시점) */
 .who{margin:4px 0 22px}.num .gi,.num .bn{font-size:18px}.cover .meta{margin-bottom:22px}
@@ -103,7 +103,7 @@ ol.steps{padding-left:22px}ol.steps li{margin:4px 0}ol.steps li::marker{color:va
  .stack td::before{content:none}
  .stack td:first-child{font-size:17px;font-weight:700;color:var(--navy);line-height:1.45;margin-bottom:6px}
  .stack td:nth-child(2){font-size:15.5px;line-height:1.7}
- .stack td:nth-child(3){display:inline-block;margin-top:10px;font-size:13px;font-weight:700;color:var(--navy);background:#f8f4ea;border:1px solid #e6dcc3;border-radius:999px;padding:2px 12px}
+ .stack td:nth-child(3){display:inline-block;margin-top:10px;font-size:13px;font-weight:700;color:var(--navy);background:#f8f4e8;border:1px solid #e3e0d7;border-radius:999px;padding:2px 12px}
  .stack tr:first-child{padding-top:4px}
  .after{padding:14px 16px}.after span{font-size:16px}
  .timeline div{font-size:14px}
@@ -118,11 +118,11 @@ ol.steps{padding-left:22px}ol.steps li{margin:4px 0}ol.steps li::marker{color:va
 .cover .role{font-size:14px;margin:0 0 20px}
 .cover .meta{margin-bottom:0}
 h2{border-bottom:0;padding:22px 0 0;border-top:1px solid var(--line);margin-top:36px}
-.rep{margin:36px 0 -6px;padding:14px 16px 0;background:#f8f4ea;border:1px solid #e6dcc3;border-bottom:0;border-radius:6px 6px 0 0;font-size:13px;font-weight:700;color:var(--navy)}
-.rep+h2{margin-top:0;border-top:0;background:#f8f4ea;border:1px solid #e6dcc3;border-top:0;border-bottom:0;padding:6px 16px 4px}
-.rep+h2+.lead{background:#f8f4ea;border:1px solid #e6dcc3;border-top:0;border-radius:0 0 6px 6px;padding:0 16px 14px;max-width:none}
+.rep{margin:36px 0 -6px;padding:14px 16px 0;background:#f8f4e8;border:1px solid #e3e0d7;border-bottom:0;border-radius:6px 6px 0 0;font-size:13px;font-weight:700;color:var(--navy)}
+.rep+h2{margin-top:0;border-top:0;background:#f8f4e8;border:1px solid #e3e0d7;border-top:0;border-bottom:0;padding:6px 16px 4px}
+.rep+h2+.lead{background:#f8f4e8;border:1px solid #e3e0d7;border-top:0;border-radius:0 0 6px 6px;padding:0 16px 14px;max-width:none}
 h2 .no{width:1.35em;height:1.35em}
-.after{border:1px solid #e6dcc3;background:#f8f4ea;border-radius:6px}
+.after{border:1px solid #e3e0d7;background:#f8f4e8;border-radius:6px}
 .after b{background:none;border:0;padding:0;color:var(--navy)}
 @media(max-width:600px){.cover .slogan{font-size:31px}.cphoto{font-size:12px}.cv{gap:14px}}
 .doc>h2:first-child{border-top:0;padding-top:0}
@@ -130,6 +130,9 @@ h2 .no{width:1.35em;height:1.35em}
 @media(max-width:600px){h2{font-size:21px}}
 .rep{max-width:none}
 tr.new td:first-child{box-shadow:none;font-weight:500}
+
+.who{align-items:center}
+:root{--ink:#1f1f1f;--line:#e6e6e6}
 
 /* 출력용 A4: 화면에서도 A4 폭 종이로, 인쇄 시 공약마다 새 페이지 */
 html{background:#d8dbe2}
