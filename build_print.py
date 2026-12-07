@@ -17,7 +17,7 @@ tr,.after,.timeline,.bio{break-inside:avoid}
 .repbox,#p2,#p3,#plan{break-before:page}#p4{margin-top:10mm!important;padding-top:8mm!important;border-top:1px solid #e3e9f0!important}#p4,#p4+.lead,#p4+.lead+table{break-after:avoid}
 .repbox{margin-top:0}#p2,#p3,#p4,#plan{margin-top:0;border-top:0;padding-top:0}
 .toc{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:3mm;margin-top:7mm}.toc a{font-size:11.5pt;padding:2.6mm 4mm;display:flex;align-items:center;gap:2.5mm}.toc a b{margin:0;flex:none}
-.cover{padding:11mm 16mm 7mm!important}.cover .slogan{font-size:27pt!important}.toc{margin-top:5mm!important}.toc a{padding:2mm 4mm!important}.cphoto{max-height:40mm}.doc>h2:first-child{margin-top:0}.doc p{margin:0 0 2.2mm}
+.cover{padding:11mm 16mm 7mm!important}.cover .slogan{font-size:27pt!important}.toc{margin-top:5mm!important}.toc a{padding:2mm 4mm!important}.cv{grid-template-columns:minmax(0,1fr) 30mm!important}.doc>h2:first-child{margin-top:0}.doc p{margin:0 0 2.2mm}
 .kv{font-size:10pt!important;margin:6px 0}.kv th{padding:5px 12px!important;font-size:9.5pt!important}.kv td{padding:5px 12px!important}
 .ptip{margin:0;font:13px/1.5 system-ui,sans-serif;color:#3b4252;text-align:center;padding:8px;background:#eef0f4}
 @page{size:A4;margin:12mm 0}@page :first{margin-top:0}

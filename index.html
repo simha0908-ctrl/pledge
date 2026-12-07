@@ -196,6 +196,10 @@ th{background:#edf2f6}
 .kv td{padding:9px 12px;border-bottom:1px solid #e3e9f0;vertical-align:top}
 .kv td:first-child{width:7.5em;font-weight:700;color:var(--navy);background:#edf2f6;white-space:nowrap;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 @media(max-width:600px){.kv{font-size:14.5px}.kv th,.kv td{padding:8px 10px}.kv td:first-child{width:auto}}
+/* 오른쪽 끝선 통일: 가로줄, 사진, 문단을 목차 버튼과 약력 상자 끝에 맞춤 */
+p{max-width:none}
+.kicker{max-width:none}
+.cphoto{justify-self:end;width:100%}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
