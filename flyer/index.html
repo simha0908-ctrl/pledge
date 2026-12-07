@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>이정관 광주전남지부 지부위원장 후보 공약</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 두 전단을 나란히 놓고 고르는 비교판. 흰 바탕, 흑백 복사에도 버티게.
+   IDEA: 시안 A(흰 바탕 기본형)에 원래 전단 문구를 그대로 얹는다.
+   PICTURE: 큰 기호와 이름, 남색 테두리의 대표 공약 상자.
+   COLOUR/TYPE: 흰 바탕, 남색 #14213d 글씨와 괘선, 노랑 #f5b700 형광펜 강조만. Noto Sans KR.
+   LAYOUT: A4 세로 210x297mm, 100cqw = 210mm. 공약 항목은 원본처럼 2열. */
+:root{color-scheme:light dark;--bg:light-dark(#d8dbe2,#0c0f15);--navy:#14213d;--gold:#f5b700;--ink:#141a26;--sub:#4c566a;--rule:#d5dae3}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);font:16px/1.5 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;padding:20px max(2vw,10px)}
+.sheet{width:100%;aspect-ratio:210/297;margin:0;background:#fff;color:var(--ink);display:flex;flex-direction:column;box-shadow:0 10px 40px rgba(0,0,0,.25);container-type:inline-size;word-break:keep-all}
+.sheet p{margin:0}
+.top{display:grid;grid-template-columns:minmax(0,1fr) 12.5cqw;gap:.8cqw 4cqw;padding:3cqw 6cqw 2cqw;border-bottom:1cqw solid var(--navy)}
+.kick{grid-column:1/-1;font-weight:700;font-size:2.1cqw;color:var(--navy)}
+.hd{display:flex;align-items:center;gap:4cqw}
+.num{display:flex;align-items:baseline;gap:1.2cqw;color:var(--navy);flex:none}
+.num .gi{font-size:3.6cqw;font-weight:700}
+.num .n{font-size:9.5cqw;font-weight:900;line-height:.9}
+.num .n::after{content:"번";font-size:4.4cqw;margin-left:.5cqw}
+.name{font-size:5.6cqw;font-weight:900;line-height:1.15;color:var(--ink)}
+.role{font-size:2.2cqw;color:var(--sub)}
+.slogan{font-size:3.4cqw;font-weight:900;color:var(--navy);margin-top:1cqw;display:inline;background:linear-gradient(transparent 62%,var(--gold) 62%)}
+.sub2{font-size:2.1cqw;color:var(--sub);margin-top:.4cqw}
+.photo{border:.3cqw dashed #9aa4b8;border-radius:1cqw;aspect-ratio:3/4;display:grid;place-items:center;color:#7c879c;font-size:1.9cqw;align-self:start}
+.body{flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:.5cqw;padding:1.8cqw 6cqw}
+.pl{display:grid;grid-template-columns:5.6cqw minmax(0,1fr);gap:2.2cqw;align-items:start;padding:.7cqw 0}
+.pl+.pl{border-top:.2cqw solid var(--rule)}
+.no{width:5.6cqw;height:5.6cqw;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:900;font-size:2.8cqw}
+.pl h3{font-size:2.9cqw;margin:0 0 .3cqw;line-height:1.25;color:var(--navy)}
+.items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.2cqw 3cqw;margin:0;padding:0;list-style:none;font-size:1.95cqw;line-height:1.4}
+.items li{padding-left:2cqw;position:relative}
+.items li::before{content:"";position:absolute;left:.2cqw;top:.95cqw;width:.8cqw;height:.8cqw;border-radius:50%;background:var(--gold)}
+.items .w{grid-column:1/-1}
+.items .b{font-weight:700}
+.items .note{color:var(--sub);font-size:1.85cqw;padding-left:4cqw}
+.items .note::before{display:none}
+.items .chg{font-weight:700}
+.hero{border:.6cqw solid var(--navy);border-radius:2cqw;padding:1.8cqw 3cqw;display:block}
+.hero .tag{display:inline-block;background:var(--gold);color:var(--navy);font-weight:700;font-size:1.9cqw;border-radius:5cqw;padding:.3cqw 1.8cqw;margin-bottom:.8cqw}
+.hero h3{font-size:4.3cqw;font-weight:900;margin-bottom:.6cqw}
+.hero .items{font-size:2.05cqw}
+.foot{display:grid;grid-template-columns:minmax(0,1fr) 10cqw;gap:4cqw;align-items:center;padding:1.5cqw 6cqw;border-top:.2cqw solid var(--rule)}
+.bio{font-size:2.05cqw;margin:0;display:grid;grid-template-columns:auto minmax(0,1fr) auto minmax(0,1fr);gap:1cqw 2cqw}
+.bio dt{color:var(--sub);font-weight:500;white-space:nowrap}
+.bio dd{margin:0;border-bottom:.2cqw solid #b9c0cc;min-height:2.6cqw}
+.qr{aspect-ratio:1;border:.3cqw dashed var(--navy);border-radius:1cqw;display:grid;place-items:center;text-align:center;font-size:2cqw;color:var(--navy);font-weight:700;line-height:1.3}
+.bottom{border-top:.8cqw solid var(--navy);color:var(--navy);display:flex;justify-content:space-between;align-items:center;gap:3cqw;padding:1.4cqw 6cqw}
+.bottom .msg{font-size:2.2cqw;font-weight:700;line-height:1.45}
+.bottom .vote{font-size:2.3cqw;font-weight:700;text-align:right;white-space:nowrap;line-height:1.45}
+.bottom em{font-style:normal;background:linear-gradient(transparent 60%,var(--gold) 60%)}
+.cap{max-width:794px;margin:14px auto 0;font-size:13px;color:light-dark(#3b4252,#a7b0c0);text-align:center}
+@media print{@page{size:A4;margin:0}body{background:#fff;padding:0}.sheet{width:210mm;height:297mm;box-shadow:none}.cap{display:none}}
+
+.wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;max-width:1640px;margin:0 auto}
+@media(max-width:900px){.wrap{grid-template-columns:1fr}}
+h1.pg{font-size:22px;margin:0 auto 4px;max-width:1640px;color:light-dark(#141a26,#e9ecf2)}
+.pgi{margin:0 auto 18px;max-width:1640px;font-size:15px;color:light-dark(#3b4252,#a7b0c0)}
+.lab{margin:0 0 10px;color:light-dark(#141a26,#e9ecf2)}
+.lab b{font-size:18px}.lab span{display:block;font-size:14px;opacity:.85}
+.pl .after{margin-top:.4cqw;font-size:2.1cqw;color:var(--sub);font-weight:500}
+.pl .after::before{content:"→ ";color:var(--navy);font-weight:900}
+.pl .after b{color:var(--navy);background:linear-gradient(transparent 60%,var(--gold) 60%);font-weight:700;margin-right:.6cqw}
+.items.one{grid-template-columns:1fr}
+.hero .after2{margin-top:.9cqw;padding-top:.8cqw;border-top:.2cqw solid var(--rule);font-size:2.15cqw;font-weight:700;color:var(--navy)}
+.hero .after2 b{background:linear-gradient(transparent 60%,var(--gold) 60%);margin-right:.6cqw}
+.sum .items{font-size:2.3cqw;line-height:1.45}.sum .items li::before{top:1.1cqw}.sum .hero .items{font-size:2.35cqw}.sum .pl h3{font-size:3.3cqw}.sum .pl .after{font-size:2.2cqw}.sum .hero .after2{font-size:2.3cqw}.sum .pl:not(.hero){padding:.55cqw 0}.sum .items .note{font-size:2cqw}
+.sum .pl{position:relative}
+.qrp{position:absolute;top:.55cqw;right:3.2cqw;width:8cqw;text-align:center}
+.sum .hero .qrp{top:1.6cqw;right:2.6cqw}
+.sum .hero .qrp{right:calc(3.2cqw - .6cqw)}
+.sum .items.tight{grid-template-columns:minmax(0,.86fr) minmax(0,1fr);column-gap:2cqw}
+.q{width:8cqw;height:8cqw;display:grid;place-items:center;border:.2cqw dashed #9aa4b8;font-size:1.4cqw;color:var(--sub)}
+.q.ok{border:0}.q svg{width:100%;height:100%;display:block}
+.qrp span{display:block;font-size:1.45cqw;color:var(--sub);line-height:1.2;margin-top:.3cqw;white-space:nowrap}
+.sum .foot{grid-template-columns:minmax(0,1fr) 8cqw;padding-block:1.1cqw;padding-right:9.2cqw}
+.qrall{border:0;display:block;padding:0;aspect-ratio:auto}.qrall .q{width:100%;height:auto;aspect-ratio:1}.qrall span{display:block;font-size:1.45cqw;color:var(--sub);font-weight:500;margin-top:.3cqw;text-align:center}
+</style>
+</head>
+<body>
+<article class="sheet sum">
+<header class="top">
+<p class="kick">전국전력노동조합 광주전남지부 · 지부위원장 선거</p>
+<div>
+<div class="hd">
+<p class="num"><span class="gi">기호</span><span class="n">[ ]</span></p>
+<div><p class="name">이정관</p><p class="role">광주전남지부 지부위원장 후보</p></div>
+</div>
+<p style="margin-top:1cqw"><span class="slogan">듣고, 바꾸고, 지킵니다</span></p>
+<p class="sub2">광주전남 조합원이 주인인 지부</p>
+</div>
+<div class="photo">후보 사진</div>
+</header>
+
+<section class="body">
+<div class="pl hero"><div class="qrp"><div class="q" data-u="https://simha0908-ctrl.github.io/pledge/#p1"></div><span>공약 1 자세히</span></div><div>
+<span class="tag">대표 공약 1</span>
+<h3>공정하고 예측 가능한 본부 인사</h3>
+<ul class="items one">
+<li>본부·사업소 마일리지 점수 기준, 2027년 인사 TF에서 확정</li>
+<li class="b">2027년 인사 TF 발족 → 산업안전기간 사업소 의견 수렴 → 공청회 → 11월 확정</li>
+<li>지부 인사 고충 상담 창구 상설, 정기 인사 후 의견 수렴과 개선 요구</li>
+</ul>
+</div></div>
+
+<div class="pl"><div class="qrp"><div class="q" data-u="https://simha0908-ctrl.github.io/pledge/#p2"></div><span>공약 2 자세히</span></div><span class="no">2</span><div>
+<h3>조합원의 목소리를 듣습니다</h3>
+<ul class="items one">
+<li>지부 홈페이지와 SNS, 익명 소통 창구 상시 운영</li>
+<li>지회 요청 시 언제든 지회 조합원과 면담</li>
+<li class="b">세대별, 입사 연차별 정기 간담회 (5년 미만, 5~10년, 10~20년, 20년 이상)</li>
+</ul>
+</div></div>
+
+<div class="pl"><div class="qrp"><div class="q" data-u="https://simha0908-ctrl.github.io/pledge/#p3"></div><span>공약 3 자세히</span></div><span class="no">3</span><div>
+<h3>조합원을 위해 행동합니다</h3>
+<ul class="items tight">
+<li class="w">조합비 분기별 재정·세부 집행 내역 공개</li>
+<li>반기마다 공약 이행 현황 보고</li>
+<li>순천·나주 센터 통합 운영</li>
+<li class="w">광주전남에만 있는 센터장 재심사 폐지 또는 개선, 전사 기준과 같게</li>
+<li class="w">저압설비 점검 물량 위탁 요구</li>
+</ul>
+</div></div>
+
+<div class="pl"><div class="qrp"><div class="q" data-u="https://simha0908-ctrl.github.io/pledge/#p4"></div><span>공약 4 자세히</span></div><span class="no">4</span><div>
+<h3>임신·육아하는 조합원을 지킵니다</h3>
+<ul class="items">
+<li class="w b">임산부 내무 업무 전담: 나주지회 시행 중 → 본부 내 확대</li>
+<li class="w">셋째 자녀부터 시범 시행: 초등학교 3학년까지 인사발령 보류</li>
+<li>육아 복지 TF 신설</li>
+<li>만족도, 의견 수렴 후 대상 확대 검토</li>
+</ul>
+</div></div>
+</section>
+
+<footer class="foot">
+<dl class="bio">
+<dt>현 소속</dt><dd></dd><dt>입사</dt><dd></dd>
+<dt>주요 경력</dt><dd></dd><dt>노조 활동</dt><dd></dd>
+</dl>
+<div class="qr qrall"><div class="q" data-u="https://simha0908-ctrl.github.io/pledge/"></div><span>공약집 전체</span></div>
+</footer>
+<div class="bottom">
+<p class="msg">인사는 공정하게, 소통은 가까이, 약속은 끝까지.<br>광주전남 조합원의 목소리로 지부를 움직이겠습니다.</p>
+<p class="vote">투표일 <em>[날짜]</em><br>기호 [ ]번 이정관</p>
+</div>
+</article>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script>{
+for(const el of document.querySelectorAll('.q[data-u]')){
+  try{const qr=qrcode(0,'M');qr.addData(el.dataset.u);qr.make();
+    el.innerHTML=qr.createSvgTag({cellSize:4,margin:0,scalable:true});el.classList.add('ok');}
+  catch(e){el.textContent='QR';}
+}
+}</script>
+</body>
+</html>
