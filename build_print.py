@@ -1,0 +1,26 @@
+# 폰용 index.html → 출력용 print/index.html (A4). 사용: python3 build_print.py .
+import re,sys,os
+os.chdir(sys.argv[1])
+s=open('index.html',encoding='utf-8').read()
+s=re.sub(r'<meta name="viewport"[^>]*>','<meta name="viewport" content="width=840">',s)
+s=s.replace('<title>광주전남지부 지부위원장 공약집</title>','<title>광주전남지부 지부위원장 공약집 (출력용 A4)</title>')
+css='''
+/* 출력용 A4: 화면에서도 A4 폭 종이로, 인쇄 시 공약마다 새 페이지 */
+html{background:#d8dbe2}
+body{width:210mm;margin:24px auto;background:#fff;box-shadow:0 8px 30px rgba(0,0,0,.2);font-size:10.5pt;line-height:1.6;overflow:visible}
+.cover,.rep,.rep+h2,.rep+h2+.lead,.after,.toc a b,h2 .no,th,.timeline b{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.cover{padding:16mm 16mm 10mm}.doc{padding:8mm 16mm 14mm}.cover .in,.doc{max-width:none}
+.cover .slogan{font-size:30pt}.name{font-size:30pt!important}.cv{grid-template-columns:minmax(0,1fr) 38mm}
+h2{font-size:17pt}table{font-size:10pt;margin:10px 0}td:first-child{width:26%}th{padding:7px 12px}td{padding:7px 12px}
+h3{margin:18px 0 6px}
+tr,.after,.timeline,.bio{break-inside:avoid}
+.rep,#p2,#p3,#p4,#plan{break-before:page}
+.rep{margin-top:0}#p2,#p3,#p4,#plan{margin-top:0;border-top:0;padding-top:0}
+.ptip{margin:0;font:13px/1.5 system-ui,sans-serif;color:#3b4252;text-align:center;padding:8px;background:#eef0f4}
+@page{size:A4;margin:12mm 0}@page :first{margin-top:0}
+@media print{html{background:#fff}body{width:auto;margin:0;box-shadow:none}.ptip{display:none}}
+'''
+s=s.replace('</style>',css+'</style>',1)
+s=s.replace('<body>','<body>\n<p class="ptip">출력용 A4 (인쇄할 때 용지 A4, 배경 그래픽 켜기)</p>',1)
+os.makedirs('print',exist_ok=True)
+open('print/index.html','w',encoding='utf-8').write(s)
