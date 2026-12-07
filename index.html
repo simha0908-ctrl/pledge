@@ -178,6 +178,11 @@ th{background:#edf2f6}
 .repbox .lead{margin:0;padding:0;border:0;background:none;color:#dfe6f0;max-width:none}
 /* 폰: 제목 옆 자리가 없으니 스티커를 카드 맨 위, 번호 원 시작선에 */
 @media(max-width:600px){.repbox{position:relative;padding-top:50px}.repbox h2 .tag{position:absolute;top:18px;left:20px;margin:0}}
+/* "바뀌면 이렇게 됩니다": 남색 왼쪽 띠 + 남색 알약 라벨로 구분 */
+.after{background:#edf2f6;border:0;border-left:6px solid var(--navy);border-radius:4px 12px 12px 4px;padding:16px 18px;align-items:center;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.after b{background:var(--navy);color:#fff;border:0;border-radius:999px;padding:3px 13px;font-size:13px;line-height:1.5;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.after span{color:var(--navy);font-weight:700}
+@media(max-width:600px){.after{align-items:flex-start;gap:8px}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
