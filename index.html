@@ -159,6 +159,8 @@ th{background:#edf2f6}
 /* 줄바꿈되면 둘째 줄을 제목 글자 시작선에 맞춤 */
 .rep+h2{padding-left:calc(16px + 1.1475em + 10px);text-indent:calc(-1.1475em - 10px)}
 .rep+h2 .tag,.rep+h2 .no{text-indent:0}.rep+h2 .tag{margin-left:2px}
+/* 번호 원: 숫자를 원 정가운데로 (한글 글꼴 숫자가 아래로 쏠리는 것 보정, 측정값) */
+.no,.toc a b{box-sizing:border-box;line-height:1;padding:0 0 .12em;display:inline-grid;place-items:center}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
