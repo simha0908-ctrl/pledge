@@ -14,8 +14,8 @@ body{width:210mm;margin:24px auto;background:#fff;box-shadow:0 8px 30px rgba(0,0
 h2{font-size:17pt}table{font-size:10pt;margin:10px 0}td:first-child{width:26%}th{padding:7px 12px}td{padding:7px 12px}
 h3{margin:18px 0 6px}
 tr,.after,.timeline,.bio{break-inside:avoid}
-.rep,#p2,#p3,#p4,#plan{break-before:page}
-.rep{margin-top:0}#p2,#p3,#p4,#plan{margin-top:0;border-top:0;padding-top:0}
+.repbox,#p2,#p3,#p4,#plan{break-before:page}
+.repbox{margin-top:0}#p2,#p3,#p4,#plan{margin-top:0;border-top:0;padding-top:0}
 .toc{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:3mm;margin-top:7mm}.toc a{font-size:11.5pt;padding:2.6mm 4mm;display:flex;align-items:center;gap:2.5mm}.toc a b{margin:0;flex:none}
 .cover{padding:11mm 16mm 7mm!important}.cover .slogan{font-size:27pt!important}.toc{margin-top:5mm!important}.toc a{padding:2mm 4mm!important}.cphoto{max-height:40mm}.doc>h2:first-child{margin-top:0}.doc p{margin:0 0 2.2mm}
 .ptip{margin:0;font:13px/1.5 system-ui,sans-serif;color:#3b4252;text-align:center;padding:8px;background:#eef0f4}
