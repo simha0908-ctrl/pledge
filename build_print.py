@@ -1,7 +1,7 @@
-# 폰용 index.html → 출력용 print/index.html (A4). 사용: python3 build_print.py .
+# 폰용 index.html → 출력용 HTML(A4) → PDF. 사용: python3 build_print.py <저장소> <출력폴더>. GitHub에는 올리지 않음
 import re,sys,os
-os.chdir(sys.argv[1])
-s=open('index.html',encoding='utf-8').read()
+src=sys.argv[1];out=sys.argv[2] if len(sys.argv)>2 else '.'
+s=open(os.path.join(src,'index.html'),encoding='utf-8').read()
 s=re.sub(r'<meta name="viewport"[^>]*>','<meta name="viewport" content="width=840">',s)
 s=s.replace('<title>광주전남지부 지부위원장 공약집</title>','<title>광주전남지부 지부위원장 공약집 (출력용 A4)</title>')
 css='''
@@ -16,11 +16,13 @@ h3{margin:18px 0 6px}
 tr,.after,.timeline,.bio{break-inside:avoid}
 .rep,#p2,#p3,#p4,#plan{break-before:page}
 .rep{margin-top:0}#p2,#p3,#p4,#plan{margin-top:0;border-top:0;padding-top:0}
+.toc{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:3mm;margin-top:7mm}.toc a{font-size:11.5pt;padding:2.6mm 4mm;display:flex;align-items:center;gap:2.5mm}.toc a b{margin:0;flex:none}
+.cover{padding:11mm 16mm 7mm!important}.cover .slogan{font-size:27pt!important}.toc{margin-top:5mm!important}.toc a{padding:2mm 4mm!important}.cphoto{max-height:40mm}.doc>h2:first-child{margin-top:0}.doc p{margin:0 0 2.2mm}
 .ptip{margin:0;font:13px/1.5 system-ui,sans-serif;color:#3b4252;text-align:center;padding:8px;background:#eef0f4}
 @page{size:A4;margin:12mm 0}@page :first{margin-top:0}
-@media print{html{background:#fff}body{width:auto;margin:0;box-shadow:none}.ptip{display:none}}
+@media print{.toc{display:grid!important}html{background:#fff}body{width:auto;margin:0;box-shadow:none}.ptip{display:none}}
 '''
 s=s.replace('</style>',css+'</style>',1)
 s=s.replace('<body>','<body>\n<p class="ptip">출력용 A4 (인쇄할 때 용지 A4, 배경 그래픽 켜기)</p>',1)
-os.makedirs('print',exist_ok=True)
-open('print/index.html','w',encoding='utf-8').write(s)
+os.makedirs(out,exist_ok=True)
+open(os.path.join(out,'print.html'),'w',encoding='utf-8').write(s)
