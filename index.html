@@ -161,6 +161,15 @@ th{background:#edf2f6}
 .rep+h2 .tag,.rep+h2 .no{text-indent:0}.rep+h2 .tag{margin-left:2px}
 /* 번호 원: 숫자를 원 정가운데로 (한글 글꼴 숫자가 아래로 쏠리는 것 보정, 측정값) */
 .no,.toc a b{box-sizing:border-box;line-height:1;padding:0 0 .12em;display:inline-grid;place-items:center}
+/* 목차 번호: 홍보물 대표 공약과 같게 흰 원, 남색 숫자 (노랑은 "지킵니다", "대표 공약"만) */
+.toc a b{background:#fff;color:var(--navy)}
+/* 홍보물 색 규칙에 맞춤: 진한 남색 테두리 대신 연회색 칸 */
+.bio{border:0;background:#edf2f6;border-radius:12px}
+.bio .photo{border:0;background:#fff;color:#5b6b82}
+.bio dd{border-bottom-color:#c3cede}
+.timeline div{border:0;background:#edf2f6;border-radius:12px}
+.timeline b{border-bottom:2px solid var(--navy)}
+.close{border-top:4px solid var(--navy)}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>

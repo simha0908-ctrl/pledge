@@ -8,7 +8,7 @@ css='''
 /* 출력용 A4: 화면에서도 A4 폭 종이로, 인쇄 시 공약마다 새 페이지 */
 html{background:#d8dbe2}
 body{width:210mm;margin:24px auto;background:#fff;box-shadow:0 8px 30px rgba(0,0,0,.2);font-size:10.5pt;line-height:1.6;overflow:visible}
-.cover,.rep,.rep+h2,.rep+h2+.lead,.after,.toc a b,h2 .no,th,.timeline b{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.cover,.rep,.rep+h2,.rep+h2+.lead,.after,.toc a b,h2 .no,th,td,.timeline b,.timeline div,.bio,.bio .photo,h2 .tag{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .cover{padding:16mm 16mm 10mm}.doc{padding:8mm 16mm 14mm}.cover .in,.doc{max-width:none}
 .cover .slogan{font-size:30pt}.name{font-size:30pt!important}.cv{grid-template-columns:minmax(0,1fr) 38mm}
 h2{font-size:17pt}table{font-size:10pt;margin:10px 0}td:first-child{width:26%}th{padding:7px 12px}td{padding:7px 12px}
