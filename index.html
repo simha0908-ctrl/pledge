@@ -133,6 +133,22 @@ tr.new td:first-child{box-shadow:none;font-weight:500}
 
 .who{align-items:center}
 :root{--ink:#1f1f1f;--line:#e6e6e6}
+
+/* 순시앱 팔레트 */
+:root{--navy:#172d4f;--gold:#feeeb7;--ink:#1a2330;--line:#e3e9f0}
+.kicker{color:#c3cede}.role{color:#c3cede}
+.cphoto{background:#edf2f6;border-radius:10px;color:#5b6b82}
+.toc a{border-radius:14px;border-color:rgba(255,255,255,.35);background:rgba(255,255,255,.08)}
+.rep,.rep+h2,.rep+h2+.lead{background:var(--navy);border-color:var(--navy);color:#fff}
+.rep{color:var(--navy)}.rep{background:var(--navy)}
+.rep::before{content:"대표 공약";display:inline-block;background:var(--gold);color:var(--navy);border-radius:999px;padding:1px 12px}
+.rep{font-size:0}.rep::before{font-size:13px}
+.rep+h2{color:#fff}.rep+h2 .no{background:#fff;color:var(--navy)}
+.rep+h2+.lead{color:#dfe6f0}
+.after{background:#edf2f6;border-color:#e3e9f0}
+.stack td:nth-child(3){background:#edf2f6!important;border-color:#e3e9f0!important}
+th{background:#edf2f6}
+.timeline b{border-bottom-color:var(--navy)}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
