@@ -190,6 +190,12 @@ th{background:#edf2f6}
  .stack tr{padding-block:16px}
  h3{font-size:20px;letter-spacing:-.01em}
 }
+/* 간담회 운영 방식, 직무별 날: 폰에서도 표 그대로 */
+.kv{width:100%;border-collapse:collapse;font-size:15px}
+.kv th{background:var(--navy);color:#fff;text-align:left;padding:8px 12px;font-size:14px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.kv td{padding:9px 12px;border-bottom:1px solid #e3e9f0;vertical-align:top}
+.kv td:first-child{width:7.5em;font-weight:700;color:var(--navy);background:#edf2f6;white-space:nowrap;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@media(max-width:600px){.kv{font-size:14.5px}.kv th,.kv td{padding:8px 10px}.kv td:first-child{width:auto}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -269,7 +275,7 @@ th{background:#edf2f6}
 <tr><td>직무별 '○○의 날' 신설 시범 운영</td><td>사무기술담당원의 날(1분기), ICT의 날(2분기), 사무의 날(3분기), 배전원의 날(4분기)을 새로 만들어 차례로 시범 운영</td><td>시범 운영 후 정례화 검토</td></tr>
 </tbody></table>
 <h3>입사 연차별 간담회 운영 방식</h3>
-<table class="stack">
+<table class="kv">
 <thead><tr><th>항목</th><th>내용</th></tr></thead>
 <tbody>
 <tr><td>구간</td><td>5년 미만, 5~10년, 10~20년, 20년 이상</td></tr>
@@ -278,7 +284,7 @@ th{background:#edf2f6}
 <tr><td>이후</td><td>본부와 협의가 필요한 의견은 지부가 정리해 협의 안건으로 올립니다</td></tr>
 </tbody></table>
 <h3>직무별 '○○의 날' 신설 (시범 운영)</h3>
-<table class="stack">
+<table class="kv">
 <thead><tr><th>신설</th><th>시범 운영 시기</th></tr></thead>
 <tbody>
 <tr><td>사무기술담당원의 날</td><td>1분기</td></tr>
