@@ -249,7 +249,7 @@ h3{border-left:4px solid var(--navy);padding-left:11px;line-height:1.4}
 /* 폰 표지: 사진 칸을 왼쪽 글 묶음 높이에 맞춤 */
 @media(max-width:600px){.cv{grid-template-columns:minmax(0,1fr) 34vw;align-items:stretch}.cphoto{aspect-ratio:auto;height:auto;margin:8px 0 6px}.cover .role{margin-bottom:0}}
 @media(max-width:600px){.stack tr.new td:first-child{font-weight:900}}
-</style>
+.vt{display:inline-block;vertical-align:middle;white-space:nowrap;border:2px solid var(--navy);color:var(--navy);border-radius:999px;padding:1px 10px;font-size:13px;line-height:1.5;font-weight:800;margin-right:8px;position:relative;top:-2px;text-indent:0}.repbox h2 .vt,.rep+h2 .vt{border-color:#fff;color:#fff}</style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
@@ -273,7 +273,7 @@ h3{border-left:4px solid var(--navy);padding-left:11px;line-height:1.4}
 <li><a href="#p1"><span class="st">공약 1</span><b>공정하고 예측 가능한 본부 인사</b></a></li>
 <li><a href="#p2"><span class="st">공약 2</span><b>조합원의 목소리를 듣습니다</b></a></li>
 <li><a href="#p3"><span class="st">공약 3</span><b>조합원을 위해 행동합니다</b></a></li>
-<li><a href="#p4"><span class="st">공약 4</span><b>임신·육아하는 조합원을 지킵니다</b></a></li>
+<li><a href="#p4"><span class="st">공약 4</span><b>조합원의 일과 생활을 지킵니다</b></a></li>
 </ol>
 
 <h2 id="intro">출마의 변</h2>
@@ -298,13 +298,13 @@ h3{border-left:4px solid var(--navy);padding-left:11px;line-height:1.4}
 
 <hr class="sec">
 <div class="repbox">
-<h2 id="p1"><span class="no">1</span>공정하고 예측 가능한 본부 인사 <span class="tag">대표 공약</span></h2>
+<h2 id="p1"><span class="no">1</span><span class="vt">바꿉니다</span>공정하고 예측 가능한 본부 인사 <span class="tag">대표 공약</span></h2>
 <p class="lead">조합원 의견으로 인사 기준을 세우고, 인사 뒤 고충을 듣고 고치는 본부 인사를 만들겠습니다.</p>
 </div>
 <table class="stack">
 <thead><tr><th>세부 약속</th><th>실행 방법</th><th>목표 시점</th></tr></thead>
 <tbody>
-<tr><td>본부·사업소 세부 마일리지 점수 산정</td><td>마일리지 점수를 세 가지로 나눠 2027년 인사 TF에서 세부 기준 확정<br>① 본부: 부서별 마일리지 점수 + 부서별 동료 평가 점수<br>② 사업소: 사업소별 마일리지 점수 + 부서별 동료 평가 점수<br>③ 공통: 조합 활동 참여 마일리지</td><td>2027년 인사 TF 확정 후</td></tr>
+<tr><td>본부·사업소 세부 마일리지 점수 산정</td><td>마일리지 점수를 두 가지로 나눠 2027년 인사 TF에서 세부 기준 확정<br>① 본부: 부서별 마일리지 점수 + 부서별 동료 평가 점수<br>② 사업소: 사업소별 마일리지 점수 + 부서별 동료 평가 점수</td><td>2027년 인사 TF 확정 후</td></tr>
 <tr><td>인사 고충 상담 예약제</td><td>인사 고충 상담을 예약제로 운영하고, 예약은 지부 홈페이지로 받겠습니다.</td><td>2027년 인사 TF 확정 후</td></tr>
 <tr><td>정기 인사 후 사후 점검</td><td>인사 직후 조합원 의견을 모아 문제 사례를 정리하고 다음 인사에서 개선</td><td>2027년 인사 TF 확정 후</td></tr>
 </tbody></table>
@@ -319,16 +319,16 @@ h3{border-left:4px solid var(--navy);padding-left:11px;line-height:1.4}
 <div class="after"><b>바뀌면 이렇게 됩니다</b><span>조합원이 함께 만든 기준으로 인사하고, 아쉬운 점은 사후 점검으로 고쳐 갑니다.</span></div>
 
 <hr class="sec">
-<h2 id="p2"><span class="no">2</span>조합원의 목소리를 듣습니다</h2>
+<h2 id="p2"><span class="no">2</span><span class="vt">듣습니다</span>조합원의 목소리를 듣습니다</h2>
 <p class="lead">온라인 소통 창구를 늘 열어 두고, 입사 연차와 직무마다 다른 고민을 따로 듣겠습니다.</p>
 <table class="stack">
 <thead><tr><th>세부 약속</th><th>실행 방법</th><th>주기</th></tr></thead>
 <tbody>
 <tr><td>지부 홈페이지·SNS 소통</td><td>지부 홈페이지를 개설하고 SNS를 함께 운영해 지부 소식을 알리고 조합원 의견 청취</td><td>상시</td></tr>
-<tr><td>익명 소통 창구 상시 운영</td><td>익명으로 의견을 낼 수 있는 창구를 상시 운영</td><td>상시</td></tr>
+<tr><td>익명 소통 창구 상시 운영</td><td>익명으로 의견을 낼 수 있는 창구를 상시 운영하고, 올라온 의견에는 7일 내 답변</td><td>상시 (7일 내 답변)</td></tr>
 <tr><td>지회 요청 시 조합원 면담</td><td>각 지회가 요청하면 언제든 지회를 찾아가 지회 조합원과 면담</td><td>요청 시 수시</td></tr>
-<tr><td>입사 연차별 정기 간담회</td><td>연차 구간별로 따로 간담회를 열어 구간마다 다른 고민 청취</td><td>구간별 반기 1회</td></tr>
-<tr><td>직무별 '○○의 날' 신설 시범 운영</td><td>사무기술담당원의 날(1분기), ICT의 날(2분기), 사무의 날(3분기), 배전원의 날(4분기)을 새로 만들어 차례로 시범 운영</td><td>시범 운영 후 정례화 검토</td></tr>
+<tr><td>입사 연차별 정기 간담회</td><td>연차 구간별로 따로 간담회를 열어 구간마다 다른 고민 청취</td><td>매년 4월, 10월</td></tr>
+<tr><td>직무별 '○○의 날' 신설 시범 운영</td><td>사무기술담당원의 날(3월), ICT의 날(6월), 사무의 날(9월), 배전원의 날(11월)을 새로 만들어 차례로 시범 운영</td><td>시범 운영 후 정례화 검토</td></tr>
 </tbody></table>
 <h3>입사 연차별 간담회 운영 방식</h3>
 <table class="kv">
@@ -343,38 +343,38 @@ h3{border-left:4px solid var(--navy);padding-left:11px;line-height:1.4}
 <table class="kv">
 <thead><tr><th>신설</th><th>시범 운영 시기</th></tr></thead>
 <tbody>
-<tr><td>사무기술담당원의 날</td><td>1분기</td></tr>
-<tr><td>ICT의 날</td><td>2분기</td></tr>
-<tr><td>사무의 날</td><td>3분기</td></tr>
-<tr><td>배전원의 날</td><td>4분기</td></tr>
+<tr><td>사무기술담당원의 날</td><td>3월</td></tr>
+<tr><td>ICT의 날</td><td>6월</td></tr>
+<tr><td>사무의 날</td><td>9월</td></tr>
+<tr><td>배전원의 날</td><td>11월</td></tr>
 </tbody></table>
 <div class="after"><b>바뀌면 이렇게 됩니다</b><span>불편한 점을 지부에 말할 통로가 늘고, 입사 연차와 직무별로 지부와 직접 만나는 자리가 정기적으로 생깁니다.</span></div>
 
 <hr class="sec">
-<h2 id="p3"><span class="no">3</span>조합원을 위해 행동합니다</h2>
+<h2 id="p3"><span class="no">3</span><span class="vt">행동합니다</span>조합원을 위해 행동합니다</h2>
 <p class="lead">지부가 무엇을 했고, 공약을 얼마나 지켰는지 정해진 날에 공개하겠습니다.</p>
 <table class="stack">
 <thead><tr><th>세부 약속</th><th>실행 방법</th><th>주기</th></tr></thead>
 <tbody>
-<tr><td>공약 이행 보고</td><td>공약별 진행 상황을 완료·진행·미착수로 나눠 보고</td><td>반기 1회</td></tr>
-<tr><td>순천·나주 배전센터 통합 운영</td><td>순천과 나주로 나뉜 배전센터 근무에서 생기는 인사 고충을 덜기 위해, 광주전남본부 인사규정 원칙에 따라 인사발령으로 직할 및 나주 배전센터로 운영하겠습니다. 아울러 배전센터 요원의 전문성을 높이기 위해, 50세 이상 선임 요원은 센터 근무를 유지하도록 하겠습니다.</td><td>2027년 내</td></tr>
+<tr><td>공약 이행 보고</td><td>공약별 진행 상황을 완료·진행·미착수로 나눠 보고</td><td>매년 1월, 7월</td></tr>
+<tr><td>순천·나주 배전센터 통합 운영</td><td>순천과 나주로 나뉜 배전센터 근무에서 생기는 인사 고충을 덜기 위해, 광주전남본부 인사규정 원칙에 따라 인사발령으로 직할 및 나주 배전센터로 운영하겠습니다. 아울러 배전센터 요원의 전문성을 높이기 위해, 55세 이상 선임 요원은 센터 근무를 유지하도록 하겠습니다.</td><td>2027년 내</td></tr>
 <tr class="new"><td>센터장 재심사 제도 변경 또는 폐지</td><td>광주전남에만 있는 센터장 재심사를 전사 기준에 따라 변경하거나 폐지하겠습니다.</td><td>2027년 1분기 노사협의회 안건</td></tr>
 <tr class="new"><td>저압설비 점검 물량 위탁 요구</td><td>저압 접속함 점검은 이미 위탁점검이 원칙입니다. 이 선례처럼 저압설비 점검 물량을 위탁으로 돌려 정기검사 부담을 줄이도록 본부에 요구하고, 검사자 자격이 필요한 정기검사 본 업무는 직영으로 유지</td><td>2027년 내 (본부노조 협의)</td></tr>
 <tr class="new"><td>광역화 TF 신설</td><td>지부에 광역화 TF를 꾸려, 근무형태 개선 사업소가 첫해에 겪는 문제를 조합원 입장에서 모으고 본부와 협의하겠습니다.<br>① 현장 의견 창구: 개선 사업소 조합원의 불편 사례를 상시 접수<br>② 업무 경계: 병행업무를 직영과 위탁으로 나누는 구분안을 만들어 본부에 제시<br>③ 재출동: 위탁업체 때문에 전기원이 다시 출동한 사례를 모아 개선 요구</td><td>2027년 내</td></tr>
 </tbody></table>
 
 <hr class="sec">
-<h2 id="p4"><span class="no">4</span>임신·육아하는 조합원을 지킵니다</h2>
-<p class="lead">육아 복지 TF를 새로 만들고, 셋째 자녀를 키우는 조합원부터 인사발령 보류를 시범 시행한 뒤 만족도와 직원 의견을 듣고 대상을 점차 넓히는 방안을 검토하겠습니다.</p>
+<h2 id="p4"><span class="no">4</span><span class="vt">지킵니다</span>조합원의 일과 생활을 지킵니다</h2>
+<p class="lead">생활 복지 TF를 새로 만들고, 어린 자녀나 간병이 필요한 부모를 돌보는 조합원에게 인사발령 보류를 시범 시행한 뒤 만족도와 직원 의견을 듣고 대상을 점차 넓히는 방안을 검토하겠습니다.</p>
 <table class="stack">
 <thead><tr><th>세부 약속</th><th>실행 방법</th></tr></thead>
 <tbody>
-<tr><td>육아 복지 TF 신설</td><td>육아 복지 제도를 설계하고 점검할 TF를 새로 구성. 일부 사업소에서 육아휴직을 순번을 정해 들어가는 상황을 살피고, 육아휴직 예정 직원의 의견을 직접 들어 반영</td></tr>
+<tr><td>생활 복지 TF 신설</td><td>일과 생활의 균형을 돕는 복지 제도를 설계하고 점검할 TF를 새로 구성. 일부 사업소에서 육아휴직을 순번을 정해 들어가는 상황과 간병 등 돌봄 사정을 살피고, 당사자 의견을 직접 들어 반영</td></tr>
 <tr><td>임산부 내무 업무 전담, 본부 내 확대</td><td>나주지회에서 시행 중인 임신 직원 내무 업무를 모델로 삼아, 임신한 직원의 안전을 위해 각 사업소에 내무 업무를 신설하고, 임신 기간 동안 내무 업무를 맡도록 시행</td></tr>
-<tr><td>셋째 자녀부터 시범 시행</td><td>셋째 자녀가 초등학교 3학년이 될 때까지 인사발령 보류를 시범 시행<small>단, 부부 직원이면 두 사람 중 한 명에게만 발령 보류 적용</small></td></tr>
+<tr><td>돌봄 사정 인사발령 보류 시범</td><td>어린 자녀(초등학교 3학년까지)나 간병이 필요한 부모를 돌보는 조합원에게 인사발령 보류를 시범 시행<small>단, 부부 직원이면 두 사람 중 한 명에게만 발령 보류 적용</small></td></tr>
 <tr><td>만족도·의견 수렴 후 확대 검토</td><td>시범 시행 후 만족도 조사와 직원 의견 수렴을 거쳐 대상을 점차 넓히는 방안 검토</td></tr>
 </tbody></table>
-<div class="after"><b>바뀌면 이렇게 됩니다</b><span>임신한 직원은 안전한 내무 업무를 맡을 수 있고, 셋째 자녀 가정은 아이가 어릴 때 발령 걱정을 덜 수 있습니다.</span></div>
+<div class="after"><b>바뀌면 이렇게 됩니다</b><span>임신한 직원은 안전한 내무 업무를 맡을 수 있고, 자녀나 부모를 돌보는 조합원은 돌봄이 필요한 시기에 발령 걱정을 덜 수 있습니다.</span></div>
 
 
 <hr class="sec">
