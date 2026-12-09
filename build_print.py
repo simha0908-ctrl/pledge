@@ -29,6 +29,8 @@ tr,.after,.timeline,.bio{break-inside:avoid}
 /* 6쪽(일정표, 맺음말) 여백 메우기 (2026-12-09): 일정표 2x2 카드로 크게 */
 #plan~.fine{font-size:11.5pt!important}.plancards{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:5mm!important;margin-top:6mm!important}.plancards li{padding:6mm 6mm 7mm!important;min-height:52mm}.plancards b{font-size:15pt!important;margin-bottom:3mm!important}.plancards .tx{font-size:12pt!important;line-height:1.8!important}.plancards+p{font-size:11.5pt!important;margin-top:5mm!important}
 .close{margin-top:12mm!important}.close .big{font-size:19pt!important;margin:4mm 0 5mm!important}.close p{font-size:12pt!important;line-height:1.8!important}
+/* 글씨 키움 (2026-12-09): 본문 10.5→11pt, 표 10→10.5pt. 공약 3 표는 한 쪽에 맞추려 10pt 유지 */
+body{font-size:11pt!important}table{font-size:10.5pt!important}.lead{font-size:11pt!important}#p3+.lead+table{font-size:10pt!important}.bio{padding:12px!important;gap:12px!important}.bio dl{gap:4px 12px!important}
 '''
 s=s.replace('</style>',css+'</style>',1)
 s=s.replace('<body>','<body>\n<p class="ptip">출력용 A4 (인쇄할 때 용지 A4, 배경 그래픽 켜기)</p>',1)
