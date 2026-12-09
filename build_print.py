@@ -23,10 +23,6 @@ tr,.after,.timeline,.bio{break-inside:avoid}
 @page{size:A4;margin:12mm 0}@page :first{margin-top:0}
 @media print{.toc{display:grid!important}html{background:#fff}body{width:auto;margin:0;box-shadow:none}.ptip{display:none}}
 .cover .in{display:grid;grid-template-columns:minmax(0,1fr) 38mm;column-gap:8mm}.cover .kicker{grid-column:1/-1}.cover h1{grid-column:1;margin:5mm 0 3mm!important}.cv{display:contents!important}.cv>div:first-child{grid-column:1}.cphoto{grid-column:2;grid-row:2/4;align-self:stretch;width:100%!important;aspect-ratio:auto!important;margin:6.2mm 0 1mm}.cover .role{margin-bottom:0}
-/* 1쪽, 4쪽 하단 여백 메우기 (2026-12-09) */
-#intro~p{line-height:1.7}.bio dl{gap:10px 12px!important}
-
-#p3+.lead+table{font-size:10.5pt!important}#p3+.lead+table td{padding:10px 12px!important}#p3+.lead+table+.after{margin-top:7mm!important}
 '''
 s=s.replace('</style>',css+'</style>',1)
 s=s.replace('<body>','<body>\n<p class="ptip">출력용 A4 (인쇄할 때 용지 A4, 배경 그래픽 켜기)</p>',1)
