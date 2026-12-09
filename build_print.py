@@ -23,6 +23,9 @@ tr,.after,.timeline,.bio{break-inside:avoid}
 @page{size:A4;margin:12mm 0}@page :first{margin-top:0}
 @media print{.toc{display:grid!important}html{background:#fff}body{width:auto;margin:0;box-shadow:none}.ptip{display:none}}
 .cover .in{display:grid;grid-template-columns:minmax(0,1fr) 38mm;column-gap:8mm}.cover .kicker{grid-column:1/-1}.cover h1{grid-column:1;margin:5mm 0 3mm!important}.cv{display:contents!important}.cv>div:first-child{grid-column:1}.cphoto{grid-column:2;grid-row:2/4;align-self:stretch;width:100%!important;aspect-ratio:auto!important;margin:6.2mm 0 1mm}.cover .role{margin-bottom:0}
+/* 2쪽(공약 1), 5쪽(공약 4) 하단 여백 메우기 (2026-12-09) */
+.repbox+table{font-size:11.5pt!important}.repbox+table td{padding:19px 12px!important}.repbox~h3{margin-top:14mm!important}.repbox~.tfcards{margin-top:6mm!important}.repbox~.tfcards li{min-height:40mm;padding:6mm 4mm 8mm!important}.repbox~.tfcards .tx{font-size:11pt!important}.repbox~.tfcards+.after{margin-top:14mm!important}
+#p4+.lead{font-size:12pt!important;line-height:1.8!important}#p4+.lead+table{font-size:12pt!important;margin-top:6mm!important}#p4+.lead+table td{padding:27px 12px!important;line-height:1.8!important}#p4+.lead+table+.after{margin-top:18mm!important;padding:7mm 6mm!important}
 '''
 s=s.replace('</style>',css+'</style>',1)
 s=s.replace('<body>','<body>\n<p class="ptip">출력용 A4 (인쇄할 때 용지 A4, 배경 그래픽 켜기)</p>',1)
