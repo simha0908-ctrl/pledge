@@ -252,7 +252,11 @@ h3{border-left:4px solid var(--navy);padding-left:11px;line-height:1.4}
 .vt{display:inline-block;vertical-align:middle;white-space:nowrap;border:2px solid var(--navy);color:var(--navy);border-radius:999px;padding:1px 10px;font-size:13px;line-height:1.5;font-weight:800;margin-right:8px;position:relative;top:-2px;text-indent:0}.repbox h2 .vt,.rep+h2 .vt{border-color:#fff;color:#fff}
 /* 12-10 태그: 도현체, 남색 채움, 눕힘, 노란 느낌표 */
 .vt{font-family:"Do Hyeon",sans-serif;font-weight:400;font-size:16px;background:var(--navy);color:#fff;padding:1px 12px 1px 11px}.vt i{display:inline-block;font-style:normal;transform:translateY(.1em) skewX(-12deg)}.vt i b{color:var(--gold)}
-.repbox h2 .vt,.rep+h2 .vt{background:#fff;color:var(--navy);-webkit-print-color-adjust:exact;print-color-adjust:exact}.repbox h2 .vt i b,.rep+h2 .vt i b{color:#b8962e}.vt{-webkit-print-color-adjust:exact;print-color-adjust:exact}</style>
+.repbox h2 .vt,.rep+h2 .vt{background:#fff;color:var(--navy);-webkit-print-color-adjust:exact;print-color-adjust:exact}.repbox h2 .vt i b,.rep+h2 .vt i b{color:#b8962e}.vt{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+/* 후보 사진 (2026-12-12) */
+.cphoto,.photo{position:relative;overflow:hidden}
+.cphoto img,.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%;display:block}
+</style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
@@ -267,7 +271,7 @@ h3{border-left:4px solid var(--navy);padding-left:11px;line-height:1.4}
 <div><p class="name">이정관</p></div>
 </div>
 <p class="role">광주전남지부 지부위원장 후보</p>
-</div><div class="cphoto">후보 사진</div></div>
+</div><div class="cphoto"><img src="photo.jpg" alt="이정관 후보"></div></div>
 
 </div></header>
 
@@ -287,7 +291,7 @@ h3{border-left:4px solid var(--navy);padding-left:11px;line-height:1.4}
 
 <h3>후보 약력</h3>
 <div class="bio">
-<div class="photo">사진</div>
+<div class="photo"><img src="photo.jpg" alt="이정관 후보"></div>
 <dl>
 <dt>이름</dt><dd>이정관</dd>
 <dt>현 소속</dt><dd></dd>
