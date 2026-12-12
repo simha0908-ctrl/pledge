@@ -176,6 +176,11 @@ h1.pg{font-size:22px;margin:0 auto 4px;max-width:1640px;color:light-dark(#141a26
 /* 후보 사진 (2026-12-12) */
 .cphoto,.photo{position:relative;overflow:hidden}
 .cphoto img,.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%;display:block}
+
+/* 사진 키움 (2026-12-12): 띠 높이는 그대로, 사진이 윗줄부터 아래까지 */
+.top{grid-template-columns:minmax(0,1fr) 23cqw;column-gap:4cqw}
+.top .kick{grid-column:1}
+.top .photo{grid-column:2;grid-row:1/span 2;align-self:stretch;aspect-ratio:auto}
 </style>
 </head>
 <body>
