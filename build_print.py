@@ -70,6 +70,8 @@ body{font-size:11pt!important}table{font-size:10.5pt!important}.lead{font-size:1
 #p3+.lead+table+.after,#p4+.lead+table+.after{display:block!important}
 #p3+.lead+table+.after>b,#p4+.lead+table+.after>b{display:inline-block!important;margin:0 0 2.5mm!important}
 #p3+.lead+table+.after>span,#p4+.lead+table+.after>span{display:block!important}
+/* 공개 페이지 첫머리 홍보물(iframe)은 출력에서 빼고, 홍보물 PDF를 따로 앞에 붙임 */
+.fly{display:none!important}@page :first{margin-top:12mm}.doc>h2:first-child{margin-top:0!important}
 '''
 s=s.replace('</style>',css+'</style>',1)
 s=s.replace('<body>','<body>\n<p class="ptip">출력용 A4 (인쇄할 때 용지 A4, 배경 그래픽 켜기)</p>',1)
