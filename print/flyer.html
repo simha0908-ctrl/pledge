@@ -205,7 +205,7 @@ h1.pg{font-size:22px;margin:0 auto 4px;max-width:1640px;color:light-dark(#141a26
 </header>
 
 <section class="body">
-<div class="pl"><div class="qrp"><div class="q" data-u="https://simha0908-ctrl.github.io/pledge/#p1"></div><span>공약 1 자세히</span></div><div>
+<div class="pl"><div>
 <h3><span class="no">1</span><span class="vt"><i>듣습니다<b>!</b></i></span>조합원의 목소리에 귀 기울이겠습니다</h3>
 <ul class="items one">
 <li>지부 홈페이지와 SNS 운영, 익명 소통 창구 빠르게 답변</li>
@@ -215,7 +215,7 @@ h1.pg{font-size:22px;margin:0 auto 4px;max-width:1640px;color:light-dark(#141a26
 </ul>
 </div></div>
 
-<div class="pl hero"><div class="qrp"><div class="q" data-u="https://simha0908-ctrl.github.io/pledge/#p2"></div><span>공약 2 자세히</span></div><div>
+<div class="pl hero"><div>
 <h3><span class="no">2</span><span class="vt"><i>바꿉니다<b>!</b></i></span>공정하고 예측 가능한 본부 인사<span class="tag">대표 공약</span></h3>
 <ul class="items one">
 <li>본부·사업소 마일리지 기준, 조합원 의견으로 재정립</li>
@@ -224,7 +224,7 @@ h1.pg{font-size:22px;margin:0 auto 4px;max-width:1640px;color:light-dark(#141a26
 </ul>
 </div></div>
 
-<div class="pl"><div class="qrp"><div class="q" data-u="https://simha0908-ctrl.github.io/pledge/#p3"></div><span>공약 3 자세히</span></div><div>
+<div class="pl"><div>
 <h3><span class="no">3</span><span class="vt"><i>행동합니다<b>!</b></i></span>조합원의 권익 향상을 위해 발로 뛰겠습니다</h3>
 <ul class="items tight">
 <li class="w">배전건설 조직 확대, NDIS 인력 배치, 건설 조직이 마무리 후 인계</li>
@@ -235,7 +235,7 @@ h1.pg{font-size:22px;margin:0 auto 4px;max-width:1640px;color:light-dark(#141a26
 </ul>
 </div></div>
 
-<div class="pl"><div class="qrp"><div class="q" data-u="https://simha0908-ctrl.github.io/pledge/#p4"></div><span>공약 4 자세히</span></div><div>
+<div class="pl"><div>
 <h3><span class="no">4</span><span class="vt"><i>지킵니다<b>!</b></i></span>조합원의 일과 생활을 지킵니다</h3>
 <ul class="items">
 <li class="w">가족 돌봄 TF 신설: 출산, 육아휴직, 다자녀 돌봄 사정 점검</li>
@@ -256,13 +256,5 @@ h1.pg{font-size:22px;margin:0 auto 4px;max-width:1640px;color:light-dark(#141a26
 <p class="vote">투표일 <em>12월 29일(화)</em> / 이정관</p>
 </div>
 </article>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
-<script>{
-for(const el of document.querySelectorAll('.q[data-u]')){
-  try{const qr=qrcode(0,'M');qr.addData(el.dataset.u);qr.make();
-    el.innerHTML=qr.createSvgTag({cellSize:4,margin:0,scalable:true});el.classList.add('ok');}
-  catch(e){el.textContent='QR';}
-}
-}</script>
 </body>
 </html>
