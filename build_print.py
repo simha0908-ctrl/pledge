@@ -47,6 +47,29 @@ body{font-size:11pt!important}table{font-size:10.5pt!important}.lead{font-size:1
 #p3{margin-top:10mm!important}#p2+.lead+table td,#p3+.lead+table td{padding:7px 12px!important;line-height:1.6!important}#p2~hr.sec{margin:6mm 0!important}#p2+.lead+table+.after,#p3+.lead+table+.after{margin-top:5mm!important;padding:4mm 5mm!important}
 #p3{margin-top:8mm!important}#p2+.lead+table td,#p3+.lead+table td{padding:6px 12px!important;line-height:1.55!important}#p2~hr.sec{margin:5mm 0!important}
 #p3{margin-top:12mm!important;padding-top:6mm!important}
+/* ===== 2026-12-14 홍보물 통합 4쪽: 출력본 = 홍보물 1쪽 + 이 파일 2~4쪽. 공약 순서 듣습니다, 바꿉니다 ===== */
+/* 시안: 듣습니다 + 바꿉니다 한 쪽, 행동합니다 한 쪽, 지킵니다 + 맺음말 한 쪽 */
+.repbox{break-before:auto!important;margin-top:7mm!important}
+#p2{break-before:auto!important}
+#p3{break-before:page!important;margin-top:0!important;padding-top:0!important}
+#p4{break-before:page!important}
+#p1+.lead+table{font-size:10pt!important}
+#p1+.lead+table td{padding:5px 12px!important;line-height:1.5!important}
+#p1+.lead+table+.after{margin-top:4mm!important;padding:3mm 5mm!important}
+.repbox+table{font-size:10pt!important}
+.repbox+table td{padding:5px 12px!important;line-height:1.5!important}
+.repbox~h3{margin-top:5mm!important}
+.repbox~.tfcards{margin-top:3mm!important}
+.repbox~.tfcards li{min-height:0!important;padding:3mm 4mm 3mm!important}
+.repbox~.tfcards .tx{font-size:10pt!important}
+.repbox~.tfcards+.after{margin-top:4mm!important;padding:3mm 5mm!important}
+#p3+.lead+table{font-size:11pt!important;margin-top:6mm!important}
+#p3+.lead+table td{padding:14px 12px!important;line-height:1.75!important}
+#p3+.lead+table+.after{margin-top:10mm!important;padding:6mm 6mm!important}
+/* 3쪽, 4쪽 바뀌면 박스: 라벨을 위로, 글 폭 넓게 */
+#p3+.lead+table+.after,#p4+.lead+table+.after{display:block!important}
+#p3+.lead+table+.after>b,#p4+.lead+table+.after>b{display:inline-block!important;margin:0 0 2.5mm!important}
+#p3+.lead+table+.after>span,#p4+.lead+table+.after>span{display:block!important}
 '''
 s=s.replace('</style>',css+'</style>',1)
 s=s.replace('<body>','<body>\n<p class="ptip">출력용 A4 (인쇄할 때 용지 A4, 배경 그래픽 켜기)</p>',1)
