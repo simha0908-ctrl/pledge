@@ -31,6 +31,22 @@ tr,.after,.timeline,.bio{break-inside:avoid}
 .close{margin-top:12mm!important}.close .big{font-size:19pt!important;margin:4mm 0 5mm!important}.close p{font-size:12pt!important;line-height:1.8!important}
 /* 글씨 키움 (2026-12-09): 본문 10.5→11pt, 표 10→10.5pt. 공약 3 표는 한 쪽에 맞추려 10pt 유지 */
 body{font-size:11pt!important}table{font-size:10.5pt!important}.lead{font-size:11pt!important}#p3+.lead+table{font-size:10pt!important}.bio{padding:12px!important;gap:12px!important}.bio dl{gap:4px 12px!important}
+/* ===== 2026-12-14 4쪽 구성(일정표 삭제): 아래 규칙이 위의 6쪽용 규칙을 덮어씀 ===== */
+/* 4쪽 시안 v4: 1쪽 표지+출마의 변+약력 / 2쪽 공약 1 / 3쪽 공약 2+3 / 4쪽 공약 4+맺음말 */
+#p3{break-before:auto!important;margin-top:9mm!important}#p4{break-before:page!important}
+/* 공약 1: 한 쪽에 여유 있게 */
+.repbox+table{font-size:11pt!important}.repbox+table td{padding:12px 12px!important;line-height:1.7!important}.repbox~h3{margin-top:12mm!important}.repbox~.tfcards{margin-top:5mm!important}.repbox~.tfcards li{min-height:34mm!important;padding:5mm 4mm 6mm!important}.repbox~.tfcards .tx{font-size:10.5pt!important}.repbox~.tfcards+.after{margin-top:12mm!important;padding:6mm 6mm!important}
+/* 공약 2, 3: 한 쪽 */
+#p2+.lead+table td,#p3+.lead+table td{padding:6px 12px!important;line-height:1.55!important}#p2+.lead+table,#p3+.lead+table{font-size:10pt!important}
+#p2+.lead+table+.after,#p3+.lead+table+.after{margin-top:4mm!important;padding:3mm 5mm!important}
+/* 공약 4 + 맺음말 */
+#p4+.lead{font-size:11pt!important;line-height:1.6!important}#p4+.lead+table{font-size:10.5pt!important;margin-top:6px!important}#p4+.lead+table td{padding:9px 12px!important;line-height:1.6!important}#p4+.lead+table+.after{margin-top:5mm!important;padding:4mm 5mm!important}
+.close{margin-top:12mm!important}
+#p3{margin-top:6mm!important}#p2+.lead+table td,#p3+.lead+table td{padding:4px 12px!important;line-height:1.5!important}#p2~hr.sec{margin:4mm 0!important}
+/* v5: 3쪽 덜어낸 만큼 간격 다시 넓힘 */
+#p3{margin-top:10mm!important}#p2+.lead+table td,#p3+.lead+table td{padding:7px 12px!important;line-height:1.6!important}#p2~hr.sec{margin:6mm 0!important}#p2+.lead+table+.after,#p3+.lead+table+.after{margin-top:5mm!important;padding:4mm 5mm!important}
+#p3{margin-top:8mm!important}#p2+.lead+table td,#p3+.lead+table td{padding:6px 12px!important;line-height:1.55!important}#p2~hr.sec{margin:5mm 0!important}
+#p3{margin-top:12mm!important;padding-top:6mm!important}
 '''
 s=s.replace('</style>',css+'</style>',1)
 s=s.replace('<body>','<body>\n<p class="ptip">출력용 A4 (인쇄할 때 용지 A4, 배경 그래픽 켜기)</p>',1)
